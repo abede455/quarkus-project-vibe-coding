@@ -1,0 +1,6 @@
+/home/abede/Documents/Developments/quarkus-project-vibe-coding/src/main/java/com/cv/api/dto/CvRequest.java
+/home/abede/Documents/Developments/quarkus-project-vibe-coding/src/main/java/com/cv/api/dto/Education.java
+/home/abede/Documents/Developments/quarkus-project-vibe-coding/src/main/java/com/cv/api/dto/Experience.java
+/home/abede/Documents/Developments/quarkus-project-vibe-coding/src/main/java/com/cv/api/dto/PersonalInfo.java
+/home/abede/Documents/Developments/quarkus-project-vibe-coding/src/main/java/com/cv/api/resource/CvResource.java
+/home/abede/Documents/Developments/quarkus-project-vibe-coding/src/main/java/com/cv/api/service/PdfService.java

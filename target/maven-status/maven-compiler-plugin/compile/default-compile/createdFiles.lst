@@ -1,0 +1,6 @@
+com/cv/api/dto/CvRequest.class
+com/cv/api/dto/Education.class
+com/cv/api/dto/Experience.class
+com/cv/api/resource/CvResource.class
+com/cv/api/dto/PersonalInfo.class
+com/cv/api/service/PdfService.class
